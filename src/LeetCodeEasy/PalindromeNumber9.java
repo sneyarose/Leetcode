@@ -1,3 +1,5 @@
+package LeetCodeEasy;
+
 public class PalindromeNumber9 {
     int x=121;
     public boolean isPalindrome(int x){
